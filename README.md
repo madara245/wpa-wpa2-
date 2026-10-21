@@ -1,4 +1,4 @@
-# Wireless Security Assessment: WPA/WPA2 Passphrase Strength Auditing
+# Wireless Security Assessment: WPA/WPA2 Passphrase Strength Auditing.
 
 This repository contains documentation and methodology for auditing wireless networks to validate passphrase strength and compliance with modern security standards. The focus is on understanding the vulnerabilities of the WPA/WPA2 4-way handshake against dictionary attacks and verifying network resilience.
 
